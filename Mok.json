@@ -1,0 +1,8 @@
+[
+  {
+    "Username": "${escapeMd(user.username)}",
+    "Password": "${escapeMd(user.password)}",
+    "Role": "${escapeMd(user.role || '')}"
+    "Expired": "${escapeMd(fmtDate(user.expiresAt))}"
+  }
+]
